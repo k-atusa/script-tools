@@ -1,0 +1,15 @@
+pycryptodomex
+cryptography
+argon2-cffi
+pqcrypto
+
+requests
+PyMuPDF
+pyautogui
+
+numpy
+scipy
+pandas
+matplotlib
+opencv-python
+pytorch
