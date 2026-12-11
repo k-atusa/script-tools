@@ -67,7 +67,7 @@ class Page: # single PDF page
         return self.page.get_text()
 
     # get image from page (index int, extension str, bytes data)
-    def getImages(self) -> List[List[int, str, bytes]]:
+    def getImages(self) -> List[tuple[int, str, bytes]]:
         images = [ ]
         image_list = self.page.get_images(full=True)
         for img_index, img in enumerate(image_list):
